@@ -42,3 +42,8 @@ LOG_FORMAT = '%(asctime)s - %(levelname)s - %(message)s'
 FIRECRAWL_API_KEY = os.getenv("FIRECRAWL_API_KEY")
 if not FIRECRAWL_API_KEY:
     raise ValueError("FIRECRAWL_API_KEY environment variable is not set")
+
+# fastCRW settings (Firecrawl-compatible web scraper; single binary; self-host or cloud)
+# Defaults to the managed cloud; override CRW_API_URL for a self-hosted server.
+CRW_API_KEY = os.getenv("CRW_API_KEY")
+CRW_API_URL = os.getenv("CRW_API_URL", "https://fastcrw.com/api")

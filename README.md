@@ -131,6 +131,15 @@ project/
    FIRECRAWL_API_KEY=your_firecrawl_api_key
    ```
 
+   Optionally, use [fastCRW](https://fastcrw.com) instead of Firecrawl — a
+   Firecrawl-compatible web scraper (single binary; self-host or cloud). The
+   `CrwLoader` (`src/scrapers/crw_loader.py`) mirrors the Firecrawl loader:
+   ```
+   CRW_API_KEY=your_fastcrw_api_key
+   # Optional: override for a self-hosted server (default: https://fastcrw.com/api)
+   CRW_API_URL=http://localhost:3000
+   ```
+
 ## Usage
 
 ### 1. CSV Analysis Mode
